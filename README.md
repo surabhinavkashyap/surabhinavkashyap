@@ -1,19 +1,32 @@
+# Abhinav Kashyap
 
-<h1 align="center">Hi 👋, I'm Abhinav</h1>
-<h3 align="center">A passionate Information Technology student from India</h3>
-<img align=“right” alt=“coding” width=“400” src=“https://images.app.goo.gl/EKX5K7aUyCVyszSL9”><p align="left"> <img src="https://komarev.com/ghpvc/?username=surabhinavkashyap&label=Profile%20views&color=0e75b6&style=flat" alt="surabhinavkashyap" /> </p>
+Backend / Full-Stack Developer targeting backend and full-stack internships.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/abhinav kashyap" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abhinav kashyap" height="30" width="40" /></a>
-<a href="https://instagram.com/whynottaviii" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="whynottaviii" height="30" width="40" /></a>
-</p>
+B.Tech Information Technology student at Jabalpur Engineering College, graduating 2028. Based in Jabalpur, India. I build REST APIs, authentication, and full-stack apps with Node.js, Express, TypeScript, and React, plus AI integrations and n8n workflow automation.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+## Featured projects
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=surabhinavkashyap&show_icons=true&locale=en&layout=compact" alt="surabhinavkashyap" /></p>
+Start with **[matchcraft](https://github.com/surabhinavkashyap/matchcraft)** — evidence-backed AI resume and job matcher. React + Vite frontend, Express 5 + TypeScript API, Prisma 6, PDF/TXT resume extraction, deterministic resume/job parsing, and Gemini/OpenAI/mock AI providers with zod-validated AI output.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=surabhinavkashyap&show_icons=true&locale=en" alt="surabhinavkashyap" /></p>
+- **[secure-vault-2.0](https://github.com/surabhinavkashyap/secure-vault-2.0)** — Password manager with client-side AES-256-GCM encryption (PBKDF2), Express API, bcrypt, revocable JWT sessions stored in MongoDB, rate limiting, owner isolation, and integration tests.
+- **[url-shortener](https://github.com/surabhinavkashyap/url-shortener)** — Express 5 + MongoDB REST API with a React client; layered routes/controller/service/model, URL validation, short-code collision retry via unique index, atomic click counts, and pagination.
+- **[n8n-voice-agent-accountai](https://github.com/surabhinavkashyap/n8n-voice-agent-accountai)** — n8n backend with webhook tools for a voice agent, built as part of a course.
+- **[n8n-equity-portfolio-rebalancer](https://github.com/surabhinavkashyap/n8n-equity-portfolio-rebalancer)** — OpenAI-backed n8n agent that reads holdings from Google Sheets and outputs BUY/SELL/HOLD quantities.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=surabhinavkashyap&" alt="surabhinavkashyap" /></p>
+## Tech stack
+
+- **Languages:** JavaScript, TypeScript, C++ (DSA)
+- **Backend:** Node.js, Express, REST APIs, authentication
+- **Data:** MongoDB, PostgreSQL, Prisma
+- **Frontend:** React, Vite
+- **AI and automation:** Gemini/OpenAI APIs, n8n workflow automation
+
+## Experience
+
+**Fullstack Intern**, Senkytechno — Dec 2025 to May 2026
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/abhinav-kashyap-58b033327)
+- [Portfolio](https://abhinav-portfolio-olro.vercel.app)
+- [Email](mailto:abhinavkashyap070707@gmail.com) — abhinavkashyap070707@gmail.com
